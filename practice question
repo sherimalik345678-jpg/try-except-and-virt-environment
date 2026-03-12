@@ -1,0 +1,36 @@
+# try:
+#     num = int(input("Enter a number: "))
+#     print("Number is:", num)
+# except ValueError:
+#     print("You entered text instead of a number")
+       # ______________________________________
+# nums = [10,20,30,40]
+
+# try:
+#     index = int(input("Enter index: "))
+#     print(nums[index])
+# except ValueError:
+#     print("Invalid number")
+# except IndexError:
+#     print("Index out of range")
+    # ______________________________
+# try:
+#     num = int(input("Enter number: "))
+# except ValueError:
+#     print("Invalid input")
+# else:
+#     print("Square is:", num*num)
+#     ____________________________
+# try:
+#     num = int(input("Enter number: "))
+#     print("Number:", num)
+# except ValueError:
+#     print("Invalid input")
+# finally:
+#     print("Program finished")
+# ____________________________
+# try:
+#     file = open("data.txt")
+#     print(file.read())
+# except FileNotFoundError:
+#     print("File does not exist")
